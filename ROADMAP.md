@@ -1,26 +1,26 @@
-# Mona's Bookmark Manager
+# Bookmark Manager Roadmap
 
-A practical roadmap for making saved links easier to organize, update, and protect.
+An at-a-glance plan for improving Mona's bookmark manager.
 
 | Area | Item | Type | Priority |
 |---|---|---|---|
-| Discovery | Search & filter bookmarks | ✨ Feature | High |
-| Bookmark management | Edit a bookmark | ✨ Feature | Medium |
-| Organization | Tags or folders | ✨ Feature | Medium |
-| Portability | Import & export bookmarks | ✨ Feature | Medium |
-| Data integrity | Duplicate slugs on re-add | 🐛 Bug / risk | Medium |
-| Validation | Empty-URL validation | 🐛 Bug / risk | High |
-| Data safety | Bookmarks lost when localStorage is cleared | 🐛 Bug / risk | High |
+| Discovery | Search & filter bookmarks | 🚀 | High |
+| Bookmark management | Edit a bookmark | 🚀 | Medium |
+| Organization | Tags or folders | 🚀 | Medium |
+| Portability | Import & export bookmarks | 🚀 | Medium |
+| Data integrity | Duplicate slugs on re-add | 🐞 | Medium |
+| Validation | Empty-URL validation | 🐞 | High |
+| Data safety | Losing bookmarks when localStorage is cleared | 🐞 | High |
 
-## ✨ Planned features
+## 🚀 Planned features
 
 - 🔎 Search & filter bookmarks — priority: high
 - ✏️ Edit a bookmark — priority: medium
-- 🏷️ Organize bookmarks with tags or folders — priority: medium
-- 📦 Import and export bookmarks — priority: medium
+- 🏷️ Add tags or folders — priority: medium
+- 📦 Import & export bookmarks — priority: medium
 
-## ⚠️ Known bugs & risks
+## 🐞 Known bugs & risks
 
-- 🔁 Duplicate slugs can be created when a bookmark is re-added — priority: medium
-- 🚫 Empty URLs may be accepted without validation — priority: high
-- 🧹 Clearing localStorage can permanently remove saved bookmarks — priority: high
+- 🐞 Duplicate slugs on re-add — priority: medium
+- 🐞 Empty-URL validation — priority: high
+- 🐞 Losing bookmarks when localStorage is cleared — priority: high
